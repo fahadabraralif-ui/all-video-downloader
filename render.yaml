@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: all-video-downloader
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: MAX_PARALLEL_DOWNLOADS
+        value: "2"

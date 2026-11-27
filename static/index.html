@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SaveAll - HD Video Downloader for Facebook, Instagram, TikTok, YouTube &amp; more</title>
+  <meta name="description" content="Download HD, Full HD and 4K videos from Facebook, Instagram, TikTok, YouTube, Twitter/X and 1000+ sites, or save audio as MP3. Free, fast, no registration.">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%232563eb'/><path d='M12 5v9m0 0l-4-4m4 4l4-4M6 18h12' stroke='white' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="/" class="logo">
+        <span class="logo-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 5v9m0 0l-4-4m4 4l4-4M6 18h12"/></svg>
+        </span>
+        SaveAll
+      </a>
+      <nav class="nav-links">
+        <a href="#how">How to use</a>
+        <a href="#platforms">Supported sites</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="pill">HD &middot; Full HD &middot; 4K &middot; MP3</span>
+      <h1>All Video Downloader</h1>
+      <p class="sub">Download high-quality videos from Facebook, Instagram, TikTok, YouTube, Twitter/X and 1000+ other sites.</p>
+
+      <form id="form" class="search" autocomplete="off">
+        <div class="input-wrap">
+          <span id="detected" class="detected" title="Paste a link">
+            <svg class="link-icon" viewBox="0 0 24 24"><path d="M10 14a5 5 0 007.07 0l3-3a5 5 0 00-7.07-7.07l-1.5 1.5M14 10a5 5 0 00-7.07 0l-3 3a5 5 0 007.07 7.07l1.5-1.5"/></svg>
+          </span>
+          <input id="url" type="url" placeholder="Paste Facebook, Instagram, TikTok, YouTube link..." required>
+          <button type="button" id="paste" class="paste">Paste</button>
+        </div>
+        <button type="submit" id="submit" class="btn-primary">
+          <span class="btn-text">Download</span>
+          <span class="spinner" hidden></span>
+        </button>
+      </form>
+
+      <div id="hero-logos" class="hero-logos" aria-label="Supported platforms"></div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="error" class="alert" hidden></div>
+
+    <section id="result" class="result" hidden>
+      <div class="media">
+        <div class="thumb">
+          <img id="thumb" alt="" referrerpolicy="no-referrer">
+          <span id="duration" class="duration" hidden></span>
+        </div>
+        <div class="meta">
+          <span id="platform" class="badge"></span>
+          <h2 id="title"></h2>
+          <p id="uploader" class="muted"></p>
+        </div>
+      </div>
+      <div class="table">
+        <div class="row head"><span>Quality</span><span>Format</span><span>Size</span><span></span></div>
+        <div id="options"></div>
+      </div>
+      <p class="note">HD / 4K videos are merged on our server before download, which can take a little while. Please keep this page open.</p>
+    </section>
+
+    <section id="platforms" class="section">
+      <h2 class="section-title">Supported platforms</h2>
+      <p class="section-sub">These are the most popular ones. Any of 1000+ other video sites should work too.</p>
+      <div id="platform-grid" class="platforms"></div>
+    </section>
+
+    <section id="how" class="section">
+      <h2 class="section-title">How to download videos</h2>
+      <div class="steps">
+        <div class="step"><span class="num">1</span><h3>Copy the link</h3><p>Open the video on Facebook, Instagram, TikTok, YouTube etc. and tap <b>Share &rarr; Copy link</b>.</p></div>
+        <div class="step"><span class="num">2</span><h3>Paste &amp; click Download</h3><p>Paste the link in the box above and press <b>Download</b>. We detect the platform automatically.</p></div>
+        <div class="step"><span class="num">3</span><h3>Choose quality</h3><p>Pick 4K, Full HD, HD, SD or MP3 audio. The file saves straight to your device.</p></div>
+      </div>
+    </section>
+
+    <section class="section features">
+      <div class="feature"><b>Highest quality</b><span>Up to 4K / 8K when the original video has it. Video and audio are merged into one MP4.</span></div>
+      <div class="feature"><b>Plays everywhere</b><span>H.264 MP4 is used whenever available, so files play on any phone, PC or TV.</span></div>
+      <div class="feature"><b>No watermark</b><span>TikTok videos are saved without the watermark when possible.</span></div>
+      <div class="feature"><b>Free &amp; private</b><span>No sign-up. Files are deleted from our server after 30 minutes.</span></div>
+    </section>
+
+    <section id="faq" class="section">
+      <h2 class="section-title">Frequently asked questions</h2>
+      <details><summary>Is this video downloader free?</summary><p>Yes. It is completely free with no registration and no limit on the number of downloads.</p></details>
+      <details><summary>What is the highest quality I can download?</summary><p>The same quality the original video was uploaded in. YouTube and Vimeo go up to 4K or 8K, Facebook and Instagram usually up to 1080p, and TikTok up to 1080p.</p></details>
+      <details><summary>Can I download private videos?</summary><p>No. Only public videos can be downloaded. Private videos and videos that need a login are not supported.</p></details>
+      <details><summary>Where are the downloaded files saved?</summary><p>In your browser's default download folder (usually "Downloads"). On Android check the Downloads/Files app, and on iPhone check the Files app.</p></details>
+      <details><summary>Can I download only the audio (MP3)?</summary><p>Yes. Choose <b>Audio only (MP3)</b> in the results list. It is saved at 320 kbps.</p></details>
+      <details><summary>Why does HD download take some time?</summary><p>Most sites store HD video and audio separately. We merge them into a single MP4 for you, which takes a few seconds to a few minutes depending on the length.</p></details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> SaveAll. Not affiliated with any of the platforms listed. All trademarks belong to their owners. Download only content you own or have permission to download.</p>
+    </div>
+  </footer>
+
+  <script src="/logos.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
